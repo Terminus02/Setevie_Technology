@@ -1,0 +1,9 @@
+*
+!requirements.txt
+!main.py
+!database/
+!database/*.py
+!models/
+!models/*.py
+!routes/
+!routes/*.py
